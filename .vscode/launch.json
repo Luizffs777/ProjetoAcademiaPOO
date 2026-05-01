@@ -1,0 +1,144 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ProjetoAcademiaPOO}",
+            "name": "Debug Dia_1",
+            "target": "Dia_1",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Dia_1"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ProjetoAcademiaPOO}",
+            "name": "Release Dia_1",
+            "target": "Dia_1",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Dia_1"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ProjetoAcademiaPOO}",
+            "name": "Debug Aula_5",
+            "target": "Aula_5",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Aula_5"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ProjetoAcademiaPOO}",
+            "name": "Release Aula_5",
+            "target": "Aula_5",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Aula_5"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ProjetoAcademiaPOO}",
+            "name": "Debug Aula_4",
+            "target": "Aula_4",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Aula_4"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ProjetoAcademiaPOO}",
+            "name": "Release Aula_4",
+            "target": "Aula_4",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Aula_4"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ProjetoAcademiaPOO}",
+            "name": "Debug Aula_3",
+            "target": "Aula_3",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Aula_3"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ProjetoAcademiaPOO}",
+            "name": "Release Aula_3",
+            "target": "Aula_3",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Aula_3"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ProjetoAcademiaPOO}",
+            "name": "Debug Aula_2",
+            "target": "Aula_2",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Aula_2"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ProjetoAcademiaPOO}",
+            "name": "Release Aula_2",
+            "target": "Aula_2",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Aula_2"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ProjetoAcademiaPOO}",
+            "name": "Debug Dia_2",
+            "target": "Dia_2",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Dia_2"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ProjetoAcademiaPOO}",
+            "name": "Release Dia_2",
+            "target": "Dia_2",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Dia_2"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ProjetoAcademiaPOO}",
+            "name": "Debug Dia_3",
+            "target": "Dia_3",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Dia_3"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ProjetoAcademiaPOO}",
+            "name": "Release Dia_3",
+            "target": "Dia_3",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Dia_3"
+        }
+    ]
+}
